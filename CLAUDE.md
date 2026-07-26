@@ -1,19 +1,19 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+このファイルは、このリポジトリで作業する Claude Code (claude.ai/code) に向けたガイダンスを提供します。
 
-## Repository purpose
+## リポジトリの目的
 
-`Ruys0818/Ruys0818` is a GitHub **profile README repository** — its name matches the account username, which is the special convention GitHub uses to render `README.md` on the user's public profile page (https://github.com/Ruys0818). It is not an application or library: there is no build, lint, or test tooling, and none should be added unless the repo's purpose changes.
+`Ruys0818/Ruys0818` は GitHub の **プロフィール README リポジトリ** です。リポジトリ名がアカウントのユーザー名と一致しており、これは GitHub が `README.md` をユーザーの公開プロフィールページ (https://github.com/Ruys0818) に表示するための特別な仕組みです。アプリケーションやライブラリではないため、ビルド・lint・テストの仕組みは存在せず、リポジトリの目的が変わらない限り追加すべきではありません。
 
-## Structure
+## 構成
 
-- `README.md` — the only meaningful file. Its rendered Markdown is displayed directly on the GitHub profile page.
-- `CLAUDE.md` — this file.
+- `README.md` — 唯一の意味のあるファイル。この Markdown がそのまま GitHub のプロフィールページに表示されます。
+- `CLAUDE.md` — このファイル。
 
-## Working conventions
+## 作業上の規約
 
-- Edits here are almost always Markdown changes to `README.md` (bio, tech stack badges, stats widgets, links).
-- Keep any embedded badge/stat images (e.g. shields.io, github-readme-stats) pointed at `Ruys0818` and verify the Markdown renders correctly on GitHub (image URLs resolve, no broken links) before committing.
-- There is no code to compile, lint, or test — changes can be validated by previewing the Markdown.
-- Do not introduce application code, dependency manifests, or CI workflows here unless the user explicitly asks to repurpose the repo.
+- ここでの変更はほぼ常に `README.md` への Markdown の変更です（自己紹介、技術スタックのバッジ、統計ウィジェット、リンクなど）。
+- バッジ・統計画像（shields.io、github-readme-stats など）を埋め込む場合は `Ruys0818` を参照するようにし、コミット前に Markdown が GitHub 上で正しくレンダリングされること（画像 URL が解決すること、リンク切れがないこと）を確認してください。
+- コンパイル・lint・テストすべきコードは存在しません。変更は Markdown のプレビューで検証できます。
+- リポジトリの用途を変更するようユーザーから明示的に依頼されない限り、アプリケーションコード・依存関係マニフェスト・CI ワークフローをここに追加しないでください。
